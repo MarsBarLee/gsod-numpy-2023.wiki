@@ -4,6 +4,8 @@ Hi everyone! I’m Mars. I’m the technical writer for NumPy’s Google Summer 
 
 The [full details can be found in the project roadmap](https://medium.com/@marsbarlee/gsod-numpy-contributor-comics-project-roadmap-521280503fbd).
 
+---
+## What's happening now?
 Upcoming events:
 10 minute brainstorming sessions at:
 - NumPy Documentation Meeting, May 8 2023
