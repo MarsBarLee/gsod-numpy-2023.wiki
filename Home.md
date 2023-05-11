@@ -6,21 +6,23 @@ The [full details can be found in the project roadmap](https://medium.com/@marsb
 
 ---
 ## What's happening now?
+Current stage:
+- Outlining
+
 Upcoming events:
-10 minute brainstorming sessions at:
-- NumPy Documentation Meeting, May 8 2023
-- NumPy Community Meeting, May 10 2023
-If you prefer, you can comment on the [Google Jamboard](https://jamboard.google.com/d/1j_rEIslOh59N9cLGU1VGc7rTc88SuLTi7l4YqTqAULc/edit?usp=sharing).
+- Review #1
 
 Recently completed events:
-20 minute brainstorming session at:
+Brainstorming sessions at:
 - NumPy Newcomers Meeting, May 4 2023
+- NumPy Documentation Meeting, May 8 2023
+- NumPy Community Meeting, May 10 2023
 
 ## Timeline
 | Stage | Description | Timeline |
 |---|---|---|
-| 👉 Exploration and Gathering community input | Brainstorming and showing early work to NumPy Community Meeting and NumPy Docs Meeting. | May |
-| Outlining | Outline full scope of comics, based on community input. Determine user persona and pathways. | May |
+| ✔️ Exploration and Gathering community input | Brainstorming and showing early work to NumPy Community Meeting and NumPy Docs Meeting. | May |
+| 👉 Outlining | Outline full scope of comics, based on community input. Determine user persona and pathways. | May |
 | Review #1 | Open 1st draft for review in community meetings. | June |
 | Writing Script, Thumbnailing | Writing script and drawing thumbnails.  | July |
 | Review #2 | Open 2nd draft for review. | July |
