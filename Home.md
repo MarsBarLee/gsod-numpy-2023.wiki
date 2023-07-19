@@ -22,9 +22,9 @@ Brainstorming sessions at:
 | Stage | Description | Timeline |
 |---|---|---|
 | ✔️ Exploration and Gathering community input | Brainstorming and showing early work to NumPy Community Meeting and NumPy Docs Meeting. | May |
-| 👉 Outlining | Outline full scope of comics, based on community input. Determine user persona and pathways. | May |
-| Review #1 | Open 1st draft for review in community meetings. | June |
-| Writing Script, Thumbnailing | Writing script and drawing thumbnails.  | July |
+| ✔️ Outlining | Outline full scope of comics, based on community input. Determine user persona and pathways. | May |
+| ✔️ Review #1 | Open 1st draft for review in community meetings. | June |
+| 👉 Writing Script, Thumbnailing | Writing script and drawing thumbnails.  | July |
 | Review #2 | Open 2nd draft for review. | July |
 | Filing in with more detail | Refine sketches. | August |
 | Review #3 | Open 3rd draft for review. Finalize visual style, script, number of pages, and panel layout. | August  |
