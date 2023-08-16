@@ -7,10 +7,7 @@ The [full details can be found in the project roadmap](https://medium.com/@marsb
 ---
 ## What's happening now?
 Current stage:
-- Outlining
-
-Upcoming events:
-- Review #1
+- Review #2
 
 Recently completed events:
 Brainstorming sessions at:
@@ -24,8 +21,8 @@ Brainstorming sessions at:
 | ✔️ Exploration and Gathering community input | Brainstorming and showing early work to NumPy Community Meeting and NumPy Docs Meeting. | May |
 | ✔️ Outlining | Outline full scope of comics, based on community input. Determine user persona and pathways. | May |
 | ✔️ Review #1 | Open 1st draft for review in community meetings. | June |
-| 👉 Writing Script, Thumbnailing | Writing script and drawing thumbnails.  | July |
-| Review #2 | Open 2nd draft for review. | July |
+| ✔️ Writing Script, Thumbnailing | Writing script and drawing thumbnails.  | July |
+| 👉 Review #2 | Open 2nd draft for review. | July |
 | Filing in with more detail | Refine sketches. | August |
 | Review #3 | Open 3rd draft for review. Finalize visual style, script, number of pages, and panel layout. | August  |
 | Complete comics | Make it work! | Sept |
